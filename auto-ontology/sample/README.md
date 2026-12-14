@@ -7,6 +7,6 @@ lexicon from. As of 2026-12-14: 2,828,248 words, 43,039 unique words,
 No copyrighted text without a license permitting reuse.
 
 In this repository the corpus is stored as `sample-01.txt` through
-`sample-04.txt` (GitHub upload size limit). Concatenate them in order
+`sample-12.txt` (GitHub upload size limit). Concatenate them in order
 to recreate the single working file `sample.txt`:
-`cat sample-01.txt sample-02.txt sample-03.txt sample-04.txt > sample.txt`
+`cat sample-*.txt > sample.txt`
